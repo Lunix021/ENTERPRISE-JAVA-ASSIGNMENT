@@ -30,24 +30,28 @@ A RESTful Student Management System developed using *Java, Spring Boot, Spring D
 
 ## 📁 Project Structure
 
-text
 Student-Management/
 │
 ├── src/
 │   ├── main/
-│   │   ├── java/com/example/ucs067/studentmanagement/
-│   │   │   ├── config/
-│   │   │   │   └── SecurityConfig.java
-│   │   │   ├── controller/
-│   │   │   │   └── HelloController.java
-│   │   │   ├── exception/
-│   │   │   │   └── GlobalExceptionHandler.java
-│   │   │   ├── repository/
-│   │   │   │   ├── StudentRepository.java
-│   │   │   │   └── CourseRepository.java
-│   │   │   ├── Student.java
-│   │   │   ├── Course.java
-│   │   │   └── StudentManagementApplication.java
+│   │   ├── java/
+│   │   │   └── com/example/ucs067/studentmanagement/
+│   │   │       ├── config/
+│   │   │       │   └── SecurityConfig.java
+│   │   │       │
+│   │   │       ├── controller/
+│   │   │       │   └── HelloController.java
+│   │   │       │
+│   │   │       ├── exception/
+│   │   │       │   └── GlobalExceptionHandler.java
+│   │   │       │
+│   │   │       ├── repository/
+│   │   │       │   ├── StudentRepository.java
+│   │   │       │   └── CourseRepository.java
+│   │   │       │
+│   │   │       ├── Student.java
+│   │   │       ├── Course.java
+│   │   │       └── StudentManagementApplication.java
 │   │   │
 │   │   └── resources/
 │   │       └── application.properties
