@@ -30,6 +30,7 @@ A RESTful Student Management System developed using *Java, Spring Boot, Spring D
 
 ## 📁 Project Structure
 
+```
 Student-Management/
 │
 ├── src/
@@ -60,7 +61,7 @@ Student-Management/
 │
 ├── pom.xml
 └── README.md
-
+```
 
 ## ⚙️ Getting Started
 
